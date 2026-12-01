@@ -8,6 +8,9 @@ import jakarta.validation.constraints.NotNull;
 import jakarta.validation.constraints.Size;
 import lombok.Data;
 
+import java.util.ArrayList;
+import java.util.List;
+
 @Data
 @ValidBookCondition
 public class BookDTO {
@@ -24,4 +27,5 @@ public class BookDTO {
     private String description;
     @NotNull(message="Genre is required")
     private BookGenre genre;
+    private List<BookImagesDTO> images = new ArrayList<>();
 }

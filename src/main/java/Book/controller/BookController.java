@@ -28,8 +28,8 @@ public class BookController {
     }
 
     @PostMapping
-    public void createBook (@Valid @RequestBody BookDTO dto) {
-        service.create(dto);
+    public BookDTO createBook (@Valid @RequestBody BookDTO dto) {
+        return service.create(dto);
     }
 
     @PutMapping

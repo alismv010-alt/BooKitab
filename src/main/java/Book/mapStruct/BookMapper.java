@@ -10,6 +10,7 @@ import org.mapstruct.factory.Mappers;
 @Mapper(componentModel = "spring", uses = {AuthorMapper.class})
 public interface BookMapper {
 
+    @Mapping(target = "images", ignore = true)
     BookDTO toDTO (BookEntity entity);
     @Mapping(target="description", qualifiedByName = "trimDescription")
     BookEntity toEntity (BookDTO dto);
